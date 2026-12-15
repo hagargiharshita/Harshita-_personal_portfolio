@@ -1856,3 +1856,17 @@ nav #themeBtn:hover {
         padding: 8px;
     }
 }
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-photo {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 5px solid #d4b477;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}

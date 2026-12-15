@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Harshita C Hagargi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="index.html">HC<span>.</span></a><button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <div class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="biodata.html">Bio-data</a><a href="resume.html">Resume</a><a href="projects.html">Projects</a><a class="active" href="contact.html">Contact</a></div>
+    <button class="theme-btn" id="themeBtn" type="button">☾ Theme</button>
+  </nav></header>
+  <main class="container page narrow">
+    <div class="page-intro"><p class="eyebrow">LET'S TALK</p><h1>Contact me</h1><p>For opportunities, collaborations or a friendly hello.</p></div>
+    <div class="card-grid two">
+      <section class="content-card"><h2>Contact details</h2><p><strong>Email</strong><br><a href="mailto:hagargiharshita@gmail.com">hagargiharshita@gmail.com</a></p><p><strong>Phone</strong><br><a href="tel:+918792035250">+91 8792035250</a></p><p><strong>Location</strong><br>Bengaluru, Karnataka</p></section>
+      <section class="content-card"><h2>Send a message</h2>
+        <form id="contactForm" novalidate>
+          <label for="cname">Your name</label><input id="cname" name="name" autocomplete="name" required placeholder="Enter your name">
+          <label for="cemail">Your email</label><input id="cemail" name="email" type="email" autocomplete="email" required placeholder="name@example.com">
+          <label for="cmsg">Message</label><textarea id="cmsg" name="message" rows="5" required placeholder="Write your message"></textarea>
+          <button class="btn" type="submit">Prepare email ↗</button><p id="cresult" class="form-result" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+    <p class="small-note">This form opens your email app with the message prepared. It does not send or store messages on a server.</p>
+  </main>
+  <footer class="site-footer"><div class="container">© 2026 Harshita C Hagargi <span>Personal portfolio</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

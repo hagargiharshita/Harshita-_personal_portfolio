@@ -1862,11 +1862,53 @@ nav #themeBtn:hover {
     align-items: center;
 }
 
+/* Profile Photo - Fixed Design */
+
+.hero-image {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: transparent;
+}
+
 .profile-photo {
-    width: 250px;
-    height: 300px;
+    display: block;
+    width: 280px;
+    height: 350px;
     object-fit: cover;
-    border-radius: 20px;
+    object-position: center;
+    border-radius: 25px;
     border: 5px solid #d4b477;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    position: relative;
+    z-index: 2;
+}
+
+.photo-caption {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    padding: 12px 22px;
+    border-radius: 15px;
+    text-align: center;
+    width: max-content;
+    max-width: 90%;
+    z-index: 3;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.photo-caption h3 {
+    color: #26745d;
+    margin: 0 0 5px;
+    font-size: 16px;
+}
+
+.photo-caption p {
+    color: #777;
+    margin: 0;
+    font-size: 13px;
 }
